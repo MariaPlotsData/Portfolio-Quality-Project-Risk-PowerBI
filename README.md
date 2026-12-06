@@ -22,7 +22,8 @@ The business brief placed us in the role of analysts reporting to the **Director
 * **Connecting Data to Actionable QA Triage:** A high-level risk percentage (`19% Critical Risk`) tells leadership *that* a problem exists, but adding a dynamic **Priority 1 Watchlist** sorted by budget exposure tells QA auditors *which exact project (`PROJ_1116` — `$3.42M` Construction)* to audit on Monday morning.
 
 ### Interactive Dashboard Preview
-![Portfolio Quality & Project Performance Intelligence Dashboard](Portfolio_Quality_Dashboard_Preview.png)
+<img width="1396" height="791" alt="Portfolio_Quality_Dashboard_Preview" src="https://github.com/user-attachments/assets/75fa20f0-92c7-4f35-bef0-9d65081d46c1" />
+
 
 ---
 
